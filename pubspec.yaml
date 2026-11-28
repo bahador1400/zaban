@@ -1,0 +1,23 @@
+name: vocab_app
+description: English vocabulary app (Flutter)
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.4.3
+  path_provider: ^2.1.3
+  shared_preferences: ^2.2.3
+  just_audio: ^0.9.38
+  video_player: ^2.8.6
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+flutter:
+  uses-material-design: true
+  # فونت فارسی (مثلا Vazirmatn) را در assets/fonts بگذارید و این بخش را فعال کنید:
+  # fonts:
+  #   - family: Vazirmatn
+  #     fonts:
+  #       - asset: assets/fonts/Vazirmatn-Regular.ttf
